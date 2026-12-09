@@ -2,7 +2,7 @@
 
 const verID = document.getElementById('versionID');
 
-var ID = '0.6.35';
+var ID = '0.6.95';
 verID.textContent = 'practice version ' + ID;
 
 
