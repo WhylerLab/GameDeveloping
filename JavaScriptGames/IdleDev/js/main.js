@@ -2,7 +2,7 @@
 
 const verID = document.getElementById('versionID');
 
-var ID = '0.6.3';
+var ID = '0.6.35';
 verID.textContent = 'practice version ' + ID;
 
 
@@ -110,13 +110,13 @@ locClick.addEventListener('click', function() {
 // OFFICES
 const offices = [
     { name: 'Garage', cost: 0,
-      background: "linear-gradient(rgba(255, 255, 255, 0)), url('assets/bg/placeholder_ai1.png') center / cover no-repeat fixed #212e35",
+      background: "linear-gradient(rgba(255, 255, 255, 0)), #FFB82A",
       max: { Trainee: 5,  Junior: 3,  Senior: 1 } },
     { name: 'Small Office', cost: 20000,
-      background: "linear-gradient(rgba(255, 255, 255, 0)), url('assets/bg/placeholder_ai2.png') center / cover no-repeat fixed #2b3a55",
+      background: "linear-gradient(rgba(255, 255, 255, 0)), #FFB82A",
       max: { Trainee: 10, Junior: 6,  Senior: 3 } },
     { name: 'Medium Office', cost: 100000,
-      background: "linear-gradient(rgba(255, 255, 255, 0)), url('assets/bg/placeholder_ai3.png') center / cover no-repeat fixed #3a2b4d",
+      background: "linear-gradient(rgba(255, 255, 255, 0)), #FFB82A",
       max: { Trainee: 20, Junior: 12, Senior: 8 } }
 ];
 
