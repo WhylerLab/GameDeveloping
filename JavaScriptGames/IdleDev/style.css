@@ -5,11 +5,22 @@
     padding: 0px;
 }
 
+
+/* MEDIA */
 @font-face {
     font-family: 'Press_Start_2P';
     src: url('../IdleDev/fonts/Press_Start_2P/PressStart2P-Regular.ttf') format('truetype');
-
 }
+
+
+/* VARIABLES */
+:root {
+    --wrapperBGcolor: #FEF4EB;
+    --borderColor: #000000;
+    --backgroundColor: #FFB82A;
+    --textColor: #000000;
+}
+
 
 /* BODY */
 body {
@@ -17,10 +28,10 @@ body {
     flex-direction: column;
     align-items: center;
 
-    color: whitesmoke;
+    color: var(--wrapperBGcolor);
 
     font-family: 'Press_Start_2P';
-    background: #FFB82A;
+    background: var(--backgroundColor);
 }
 
 
@@ -53,7 +64,7 @@ body {
 
 /* VERSION */
 #versionID {
-    color: black;
+    color: var(--textColor);
 
     font-size: .6rem;
 }
@@ -132,11 +143,11 @@ body {
     width: 48%;
     height: 90px;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 #money_total_counter {
@@ -173,11 +184,11 @@ body {
 
     padding: 0.5rem 0.5rem;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 #script_file {
@@ -229,11 +240,11 @@ body {
     width: 48%;
     height: 100px;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 .label_script {
@@ -248,11 +259,11 @@ body {
     width: 48%;
     height: 100px;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 .label_app {
@@ -320,11 +331,11 @@ body {
     font-size: 10px;
     line-height: 1.2rem;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 .loc_Name {
@@ -338,11 +349,11 @@ body {
 
     margin: 1rem 0;
 
-    color: black;
-    background-color: #FFB82A;
+    color: var(--textColor);
+    background-color: var(--backgroundColor);
 
-    border-radius: 15px;
-    border: 2px solid black;
+    border-radius: 10px;
+    border: 2px solid var(--borderColor);
 }
 
 #write_loc_btn:hover {
@@ -372,11 +383,11 @@ body {
 
     margin: 1rem 0;
 
-    color: black;
-    background-color: #FFB82A;
+    color: var(--textColor);
+    background-color: var(--backgroundColor);
 
-    border-radius: 15px;
-    border: 2px solid black;
+    border-radius: 10px;
+    border: 2px solid var(--borderColor);
 }
 
 #office_btn:hover {
@@ -397,11 +408,11 @@ body {
 
     padding: 1rem 1.5rem;
 
-    color: black;
-    background-color: white;
+    color: var(--textColor);
+    background-color: var(--wrapperBGcolor);
 
     border-radius: 3px;
-    border: 3px solid black;
+    border: 3px solid var(--borderColor);
 }
 
 
@@ -434,11 +445,11 @@ body {
 
     margin: 1rem 0 1rem 0;
 
-    color: black;
-    background-color: #FFB82A;
+    color: var(--textColor);
+    background-color: var(--backgroundColor);
 
-    border-radius: 15px;
-    border: 2px solid black;
+    border-radius: 10px;
+    border: 2px solid var(--borderColor);
 
     opacity: 0.25;
 }
@@ -459,11 +470,11 @@ body {
 
     margin: 1rem 0 1rem 0;
 
-    color: black;
-    background-color: #FFB82A;
+    color: var(--textColor);
+    background-color: var(--backgroundColor);
 
-    border-radius: 15px;
-    border: 2px solid black;
+    border-radius: 10px;
+    border: 2px solid var(--borderColor);
 
     opacity: 0.25;
 }
@@ -484,11 +495,11 @@ body {
 
     margin: 1rem 0 1rem 0;
 
-    color: black;
-    background-color: #FFB82A;
+    color: var(--textColor);
+    background-color: var(--backgroundColor);
 
-    border-radius: 15px;
-    border: 2px solid black;
+    border-radius: 10px;
+    border: 2px solid var(--borderColor);
 
     opacity: 0.25;
 }
@@ -513,7 +524,11 @@ body {
 /* EXTRAS */
 
 .shadow {
-  box-shadow: 4px 4px 0 1px rgba(0, 0, 0, 1);
+    box-shadow: 4px 4px 0 1px #E78E33;
+}
+
+.shadowBtn {
+    box-shadow: 4px 4px 0 1px #000000;
 }
 
 
@@ -557,7 +572,7 @@ button {
 
     opacity: .3;
 
-    color:black;
+    color:var(--textColor);
 
     font-size: .6rem;
 }
